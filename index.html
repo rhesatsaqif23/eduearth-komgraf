@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduEarth</title>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-left">EduEarth</div>
+    <ul id="layer-menu" class="nav-right"></ul>
+  </nav>
+
+  <!-- PANEL INFORMASI -->
+  <div id="info-panel" class="info-panel">
+    <div class="panel-content">
+      <!-- Bagian ringkas -->
+      <div id="panel-summary" class="panel-summary">
+        <h2 id="panel-title">Struktur Bumi</h2>
+        <p id="panel-content">
+          Klik pada salah satu lapisan (Crust, Mantle, Outer Core, atau Inner
+          Core) untuk melihat penjelasan lebih lanjut.
+        </p>
+      </div>
+
+      <!-- Bagian detail -->
+      <div id="panel-detail" class="panel-detail">
+        <h2 id="layer-title"></h2>
+        <p id="layer-short"></p>
+        <p id="layer-full"></p>
+      </div>
+
+      <!-- Tombol bawah -->
+      <div class="panel-bottom">
+        <button id="panel-toggle-btn" class="panel-btn">Lihat Detail</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CAMERA INFO + RESET BUTTON -->
+  <div class="ui-controls">
+    <div class="camera-tips">
+      <h4>🎮 Camera Control</h4>
+      <ul>
+        <li><b>Drag kiri</b>: Putar Bumi</li>
+        <li><b>Scroll</b>: Zoom In / Out</li>
+        <li><b>Right-click + drag</b>: Geser posisi</li>
+        <li><b>Klik lapisan</b>: Lihat penjelasan</li>
+      </ul>
+    </div>
+
+    <button id="reset-view" class="reset-btn">🔄 Reset View</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
+
+
+<script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

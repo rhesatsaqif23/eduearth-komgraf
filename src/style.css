@@ -1,0 +1,259 @@
+/* GLOBAL RESET */
+
+/* Import Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@300;400;600&display=swap");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #02040a 0%, #000000 100%);
+  font-family: "Poppins", "Inter", sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  height: 60px;
+  background: rgba(10, 10, 20, 0.7);
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.nav-left {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #5eead4;
+}
+
+.nav-right {
+  display: flex;
+  gap: 26px;
+  padding-right: 40px;
+  flex-shrink: 0;
+}
+
+.nav-right li {
+  list-style: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s;
+  color: #cfcfcf;
+}
+
+.nav-right li:hover {
+  color: #5eead4;
+}
+
+/* LABEL 3D */
+.label {
+  color: #fff;
+  padding: 4px 8px;
+  background: rgba(20, 20, 20, 0.55);
+  border-radius: 6px;
+  font-size: 13px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  white-space: nowrap;
+}
+
+/* Title utama di atas Bumi */
+.title-label {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px 18px;
+  background: rgba(0, 20, 40, 0.6);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 200, 255, 0.4);
+  box-shadow: 0 0 14px rgba(0, 180, 255, 0.25);
+  backdrop-filter: blur(6px);
+  letter-spacing: 0.5px;
+}
+
+/* ===== PANEL FUTURISTIK BIRU ===== */
+/* ===== PANEL FUTURISTIK BIRU ===== */
+.info-panel {
+  position: fixed;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+  width: 340px;
+  height: 480px;
+  padding: 0; /* <-- padding dipindah ke dalam wrapper */
+
+  color: white;
+
+  background: url("https://www.transparenttextures.com/patterns/stardust.png"),
+    linear-gradient(145deg, rgba(0, 120, 255, 0.12), rgba(0, 0, 0, 0.82));
+  backdrop-filter: blur(10px);
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(0, 190, 255, 0.55);
+  box-shadow: 0 0 12px rgba(0, 180, 255, 0.35),
+    inset 0 0 18px rgba(0, 160, 255, 0.18);
+
+  overflow: hidden; /* <-- WAJIB supaya content & scrollbar tak keluar rounded */
+  z-index: 100;
+}
+
+/* Wrapper isi panel agar scroll aman */
+.panel-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  overflow-y: auto; /* <-- scroll pindah ke sini */
+  padding-right: 14px; /* <-- supaya teks tidak ketimpa scrollbar */
+  box-sizing: border-box;
+}
+
+/* Judul panel */
+.info-panel h2 {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  border-bottom: 1px solid rgba(0, 180, 255, 0.45);
+}
+
+/* Isi teks */
+.info-panel p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #dff7ff;
+}
+
+/* SCROLLBAR futuristik, mengikuti rounded panel */
+.panel-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.panel-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 180, 255, 0.6);
+  border-radius: 6px;
+}
+
+.panel-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 210, 255, 0.85);
+}
+
+/* Struktur ringkas / detail */
+.panel-summary {
+  flex: 1 0 auto;
+}
+
+.panel-detail {
+  flex: 1 0 auto;
+  display: none;
+}
+
+/* ===== BOTTOM BUTTON ===== */
+.panel-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+/* Tombol */
+.panel-btn {
+  padding: 10px 18px;
+  font-size: 16px;
+  background: rgba(0, 150, 255, 0.12);
+  color: #8feaff;
+  border: 1px solid rgba(0, 190, 255, 0.45);
+  border-radius: 8px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: 0.25s;
+}
+
+.panel-btn:hover {
+  background: rgba(0, 190, 255, 0.25);
+  color: white;
+}
+
+#panel-detail ul {
+  padding-left: 20px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+#panel-detail {
+  padding-bottom: 40px;
+}
+
+/* RESET BUTTON + INFO */
+.ui-controls {
+  position: fixed;
+  top: 100px;
+  right: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  z-index: 200;
+  font-family: "Poppins", "Inter", sans-serif;
+}
+
+.camera-tips {
+  background: rgba(10, 10, 20, 0.7);
+  border: 1px solid rgba(0, 200, 255, 0.35);
+  border-radius: 10px;
+  padding: 14px 18px;
+  width: 220px;
+  color: #dff7ff;
+  font-size: 14px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 10px rgba(0, 180, 255, 0.25);
+}
+
+.camera-tips h4 {
+  margin: 0 0 8px 0;
+  color: #5eead4;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.camera-tips ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.camera-tips li {
+  list-style: disc;
+  margin-bottom: 4px;
+}
+
+/* Tombol reset view di bawah tips */
+.reset-btn {
+  padding: 9px 16px;
+  font-size: 14px;
+  font-family: "Poppins", "Inter", sans-serif;
+  background: rgba(0, 150, 255, 0.18);
+  color: #b8eeff;
+  border: 1px solid rgba(0, 200, 255, 0.45);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+  backdrop-filter: blur(6px);
+}
+
+.reset-btn:hover {
+  background: rgba(0, 200, 255, 0.3);
+  color: #ffffff;
+}
